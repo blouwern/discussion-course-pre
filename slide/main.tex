@@ -1,0 +1,851 @@
+% !TeX document-id = {f7875879-5045-4445-babb-05407a88cfd2}
+% !TEX program = xelatex
+% !BIB program = biber
+% !TEX encoding = UTF-8 Unicode
+
+\begin{filecontents*}{bib.bib}
+@article{KaneMele2005Z2,
+  author  = {Kane, C. L. and Mele, E. J.},
+  title   = {$Z_2$ Topological Order and the Quantum Spin Hall Effect},
+  journal = {Physical Review Letters},
+  volume  = {95},
+  number  = {14},
+  pages   = {146802},
+  year    = {2005},
+  doi     = {10.1103/PhysRevLett.95.146802}
+}
+@article{Bernevig2006HgTe,
+  author  = {Bernevig, B. Andrei and Hughes, Taylor L. and Zhang, Shou-Cheng},
+  title   = {Quantum Spin Hall Effect and Topological Phase Transition in {HgTe} Quantum Wells},
+  journal = {Science},
+  volume  = {314},
+  number  = {5806},
+  pages   = {1757--1761},
+  year    = {2006},
+  doi     = {10.1126/science.1133734}
+}
+@article{Konig2007HgTe,
+  author  = {K{\"o}nig, Markus and Wiedmann, Steffen and Br{\"u}ne, Christoph and Roth, Andreas and Buhmann, Hartmut and Molenkamp, Laurens W. and Qi, Xiao-Liang and Zhang, Shou-Cheng},
+  title   = {Quantum Spin Hall Insulator State in {HgTe} Quantum Wells},
+  journal = {Science},
+  volume  = {318},
+  number  = {5851},
+  pages   = {766--770},
+  year    = {2007},
+  doi     = {10.1126/science.1148047}
+}
+@article{HasanKane2010,
+  author  = {Hasan, M. Z. and Kane, C. L.},
+  title   = {Colloquium: Topological Insulators},
+  journal = {Reviews of Modern Physics},
+  volume  = {82},
+  number  = {4},
+  pages   = {3045--3067},
+  year    = {2010},
+  doi     = {10.1103/RevModPhys.82.3045}
+}
+@article{QiZhang2011,
+  author  = {Qi, Xiao-Liang and Zhang, Shou-Cheng},
+  title   = {Topological insulators and superconductors},
+  journal = {Reviews of Modern Physics},
+  volume  = {83},
+  number  = {4},
+  pages   = {1057--1110},
+  year    = {2011},
+  doi     = {10.1103/RevModPhys.83.1057}
+}
+@article{Haldane1988,
+  author  = {Haldane, F. D. M.},
+  title   = {Model for a Quantum Hall Effect without Landau Levels: Condensed-Matter Realization of the ``Parity Anomaly''},
+  journal = {Physical Review Letters},
+  volume  = {61},
+  number  = {18},
+  pages   = {2015--2018},
+  year    = {1988},
+  doi     = {10.1103/PhysRevLett.61.2015}
+}
+@article{Thouless1982TKNN,
+  author  = {Thouless, D. J. and Kohmoto, M. and Nightingale, M. P. and den Nijs, M.},
+  title   = {Quantized Hall Conductance in a Two-Dimensional Periodic Potential},
+  journal = {Physical Review Letters},
+  volume  = {49},
+  number  = {6},
+  pages   = {405--408},
+  year    = {1982},
+  doi     = {10.1103/PhysRevLett.49.405}
+}
+@article{FuKaneMele2007,
+  author  = {Fu, Liang and Kane, C. L. and Mele, E. J.},
+  title   = {Topological Insulators in Three Dimensions},
+  journal = {Physical Review Letters},
+  volume  = {98},
+  number  = {10},
+  pages   = {106803},
+  year    = {2007},
+  doi     = {10.1103/PhysRevLett.98.106803}
+}
+@article{FuKane2007Parity,
+  author  = {Fu, Liang and Kane, C. L.},
+  title   = {Topological insulators with inversion symmetry},
+  journal = {Physical Review B},
+  volume  = {76},
+  number  = {4},
+  pages   = {045302},
+  year    = {2007},
+  doi     = {10.1103/PhysRevB.76.045302}
+}
+@article{Xia2009Bi2Se3,
+  author  = {Xia, Y. and Qian, D. and Hsieh, D. and Wray, L. and Pal, A. and Lin, H. and Bansil, A. and Grauer, D. and Hor, Y. S. and Cava, R. J. and Hasan, M. Z.},
+  title   = {Observation of a large-gap topological-insulator class with a single Dirac cone on the surface},
+  journal = {Nature Physics},
+  volume  = {5},
+  pages   = {398--402},
+  year    = {2009},
+  doi     = {10.1038/nphys1274}
+}
+@article{Zhang2009Bi2Se3,
+  author  = {Zhang, H. and Liu, C.-X. and Qi, X.-L. and Dai, X. and Fang, Z. and Zhang, S.-C.},
+  title   = {Topological insulators in {Bi2Se3}, {Bi2Te3} and {Sb2Te3} with a single Dirac cone on the surface},
+  journal = {Nature Physics},
+  volume  = {5},
+  pages   = {438--442},
+  year    = {2009},
+  doi     = {10.1038/nphys1270}
+}
+@article{Bernevig2006QSH,
+  author  = {Bernevig, B. Andrei and Zhang, Shou-Cheng},
+  title   = {Quantum Spin Hall Effect},
+  journal = {Physical Review Letters},
+  volume  = {96},
+  number  = {10},
+  pages   = {106802},
+  year    = {2006},
+  doi     = {10.1103/PhysRevLett.96.106802}
+}
+\end{filecontents*}
+
+\documentclass[
+10pt,
+aspectratio=169,
+]{beamer}
+
+\setbeamercovered{transparent=10}
+\usetheme[
+%  showheader,
+%  red,
+  purple,
+%  gray,
+%  graytitle,
+  colorblocks,
+%  noframetitlerule,
+]{Verona}
+
+% -------------------- 参考文献 --------------------
+\usepackage[style=numeric, backend=biber, sorting=none]{biblatex}
+\addbibresource{bib.bib}
+\setbeamertemplate{bibliography item}[text]
+\renewcommand*{\citesetup}{\tiny}
+
+% -------------------- 字体与中文 --------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{xeCJK}
+\usefonttheme{professionalfonts}
+\def\mathfamilydefault{\rmdefault}
+
+% 若编译环境没有 SimSun / Microsoft YaHei / SimHei，请改成你本机字体
+\setCJKmainfont{SimSun}[AutoFakeBold=true]
+\setCJKsansfont{Microsoft YaHei}[AutoFakeBold=true]
+\setCJKmonofont{SimHei}[AutoFakeBold=true]
+\providecommand{\lishu}{\CJKfamily{zhli}}
+
+% -------------------- 数学、图形、排版 --------------------
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, calc, decorations.pathreplacing, fadings}
+\usepackage{braket}
+\usepackage{listings}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{amsmath,amssymb}
+\usepackage{mathtools}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{bm}
+\usepackage{physics}
+\usepackage{array}
+\usepackage{graphicx}
+
+% -------------------- 自定义颜色和命令 --------------------
+\definecolor{mytopo}{RGB}{72,46,145}
+\definecolor{myedge}{RGB}{0,105,130}
+\definecolor{mygap}{RGB}{180,80,30}
+\definecolor{mygray}{RGB}{85,85,85}
+\definecolor{mygreen}{RGB}{4,94,54}
+
+\newcommand{\blue}[1]{\textcolor{Veronablue}{#1}}
+\newcommand{\tblue}[1]{\textcolor{myedge}{#1}}
+\newcommand{\torange}[1]{\textcolor{mygap}{#1}}
+\newcommand{\topobox}[1]{\colorbox{mytopo}{\textcolor{white}{#1}}}
+\newcommand{\edgebox}[1]{\colorbox{myedge}{\textcolor{white}{#1}}}
+\newcommand{\gapbox}[1]{\colorbox{mygap}{\textcolor{white}{#1}}}
+\newcommand{\tr}{\operatorname{Tr}}
+\newcommand{\BZ}{\mathrm{BZ}}
+\newcommand{\TRIM}{\mathrm{TRIM}}
+
+% -------------------- 目录样式：压缩 Outline，避免超出下边界 --------------------
+\setbeamertemplate{section in toc}{\hspace*{0.4em}\inserttocsectionnumber.~\inserttocsection\par}
+\setbeamertemplate{subsection in toc}{\hspace*{1.2em}\inserttocsectionnumber.\inserttocsubsectionnumber.~\inserttocsubsection\par}
+\setbeamerfont{section in toc}{size=\scriptsize}
+\setbeamerfont{subsection in toc}{size=\tiny}
+\setlength{\parskip}{0pt}
+
+% 只显示当前 section/subsection，避免全部目录淡出后超出下边界
+\AtBeginSubsection[]{%
+	\begin{frame}[t]{Outline}%
+        \vspace{-0.6em}
+        \begin{minipage}[t][0.78\textheight][t]{0.96\textwidth}
+        \footnotesize
+		\textbf{\tableofcontents[currentsection, currentsubsection, hideothersubsections]}%
+        \end{minipage}
+	\end{frame}%
+}
+
+% -------------------- 标题页 --------------------
+\title{拓扑绝缘体：从能带拓扑到受保护边界态}
+\subtitle{固体物理讨论班展示}
+\author{阚佑民，王志超}
+\mail{kanym@mail2.sysu.edu.cn\\wangzhch29@mail2.sysu.edu.cn}
+\institute[Sun Yat-sen University]{School of Physics\\Sun Yat-sen University}
+\date{\today}
+% 若本地没有 sysu_logo，请注释下一行
+\titlegraphic[width=3cm]{sysu_logo}{}
+\linespread{1.15}
+
+\begin{document}
+
+\maketitle
+
+% ============================================================
+\section{问题意识：什么是拓扑绝缘体？}
+\subsection{从普通绝缘体到拓扑绝缘体}
+
+\begin{frame}[c]{引入：体绝缘，边界导电}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.56\textwidth}
+\textbf{拓扑绝缘体（topological insulator, TI）}是一类具有如下结构的量子材料：
+\begin{itemize}
+    \item \gapbox{体态有能隙}：费米能级位于体能带禁带中，体内低能载流子被冻结；
+    \item \edgebox{边界态无能隙}：二维材料的边缘或三维材料的表面存在导电态；
+    \item \topobox{导电性由拓扑保护}：只要不关闭体能隙、不破坏保护对称性，边界态不能被连续消除。
+\end{itemize}
+\vspace{0.4em}
+\textbf{核心反常点：}从体能带看它像绝缘体；从边界输运看它又像金属。普通能带绝缘体和拓扑绝缘体的差别不在于“有没有能隙”，而在于\tblue{占据态波函数在整个布里渊区上的拓扑结构}。
+\end{column}
+\begin{column}{0.38\textwidth}
+\begin{tikzpicture}[scale=0.85, every node/.style={font=\small}]
+    \draw[thick, fill=mygray!15] (0,0) rectangle (3.8,2.4);
+    \node at (1.9,1.2) {Bulk gap};
+    \draw[very thick, myedge, ->] (0.1,0.25) -- (3.55,0.25);
+    \draw[very thick, myedge, <-] (0.25,2.15) -- (3.7,2.15);
+    \draw[very thick, myedge, ->] (0.25,0.1) -- (0.25,2.15);
+    \draw[very thick, myedge, <-] (3.55,0.25) -- (3.55,2.3);
+    \node[myedge] at (1.9,-0.35) {helical edge states};
+    \node[mytopo] at (1.9,2.85) {2D TI / QSH insulator};
+\end{tikzpicture}
+\vspace{0.6em}
+\begin{block}{讨论班主线}
+为什么“绝缘体”仍可导电？为什么叫“拓扑”？数学不变量怎样对应实验可观测边界态？
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{拓扑绝缘体的关键词}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.48\textwidth}
+\begin{exampleblock}{物理关键词}
+\begin{itemize}
+    \item 能带反转（band inversion）
+    \item 自旋轨道耦合（spin-orbit coupling）
+    \item 时间反演对称性（time-reversal symmetry）
+    \item Kramers 简并
+    \item 边界态与自旋-动量锁定
+\end{itemize}
+\end{exampleblock}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{exampleblock}{数学关键词}
+\begin{itemize}
+    \item Berry connection / Berry curvature
+    \item Chern number
+    \item $Z_2$ topological invariant
+    \item bulk-boundary correspondence
+    \item 同伦等价与拓扑相变
+\end{itemize}
+\end{exampleblock}
+\end{column}
+\end{columns}
+\vspace{0.6em}
+\begin{block}{本报告的判断标准}
+一个绝缘体是否拓扑非平庸，不由局域序参量判断，而由全局能带波函数的拓扑不变量判断。拓扑不变量改变必须经历\torange{体能隙关闭再打开}。
+\end{block}
+\end{frame}
+
+\begin{frame}{报告脉络：从量子霍尔到拓扑绝缘体}
+\vspace{-0.4em}
+\begin{center}
+\resizebox{0.94\textwidth}{!}{%
+\begin{tikzpicture}[node distance=0.42cm, every node/.style={font=\scriptsize}]
+\node[draw, rounded corners, fill=mygray!10, text width=2.35cm, minimum height=1.25cm, align=center] (qhe) {整数\\量子霍尔效应\\$C\in\mathbb{Z}$};
+\node[draw, rounded corners, fill=mygray!10, text width=2.35cm, minimum height=1.25cm, align=center, right=of qhe] (chern) {Berry 曲率\\Chern 数\\手征边界态};
+\node[draw, rounded corners, fill=mygray!10, text width=2.35cm, minimum height=1.25cm, align=center, right=of chern] (qsh) {量子自旋霍尔\\Kane--Mele\\$\nu\in Z_2$};
+\node[draw, rounded corners, fill=mygray!10, text width=2.35cm, minimum height=1.25cm, align=center, right=of qsh] (bhz) {HgTe/CdTe\\BHZ 模型\\带反转};
+\node[draw, rounded corners, fill=mygray!10, text width=2.35cm, minimum height=1.25cm, align=center, right=of bhz] (ti3d) {三维 TI\\表面 Dirac 锥\\强/弱指标};
+\draw[-{Latex[length=2mm]}, thick, mytopo] (qhe) -- (chern);
+\draw[-{Latex[length=2mm]}, thick, mytopo] (chern) -- (qsh);
+\draw[-{Latex[length=2mm]}, thick, mytopo] (qsh) -- (bhz);
+\draw[-{Latex[length=2mm]}, thick, mytopo] (bhz) -- (ti3d);
+\end{tikzpicture}%
+}
+\end{center}
+\vspace{0.25em}
+\small
+\begin{itemize}\setlength{\itemsep}{0.35em}
+    \item \textbf{历史来源：}TKNN 的 Chern 数解释量子霍尔电导量子化。
+    \item \textbf{关键推广：}在时间反演对称体系中，总 Chern 数为零，但仍可存在 $Z_2$ 拓扑分类。
+    \item \textbf{材料实现：}HgTe/CdTe 量子阱中能带随阱宽发生反转，直接实现二维 TI。
+\end{itemize}
+\end{frame}
+
+% ============================================================
+\section{为什么“拓扑”？数学形式与物理含义}
+\subsection{Berry曲率与Chern数}
+
+\begin{frame}{Bloch能带中的几何结构}
+晶体平移对称性使单电子本征态写为：
+\begin{equation}
+    \psi_{n\bm{k}}(\bm{r})=e^{i\bm{k}\cdot\bm{r}}u_{n\bm{k}}(\bm{r}),\qquad
+    H(\bm{k})\ket{u_{n\bm{k}}}=E_n(\bm{k})\ket{u_{n\bm{k}}}.
+\end{equation}
+\vspace{-0.2em}
+\begin{block}{关键点}
+$\bm{k}$ 遍历整个布里渊区时，$\ket{u_{n\bm{k}}}$ 构成一个定义在动量空间上的复向量丛。拓扑性质不由某一点的能量决定，而由\tblue{整片占据能带波函数如何在 $\BZ$ 上缠绕}决定。
+\end{block}
+定义 Berry 联络和 Berry 曲率：
+\begin{equation}
+    \bm{\mathcal{A}}_n(\bm{k})=i\bra{u_{n\bm{k}}}\nabla_{\bm{k}}\ket{u_{n\bm{k}}},\qquad
+    \bm{\Omega}_n(\bm{k})=\nabla_{\bm{k}}\times\bm{\mathcal{A}}_n(\bm{k}).
+\end{equation}
+其中 $\bm{\Omega}_n$ 可理解为动量空间的“磁场”，其通量给出拓扑量子数。
+\end{frame}
+
+\begin{frame}{Chern数：二维量子霍尔态的拓扑不变量}
+二维绝缘体的第 $n$ 条能带 Chern 数定义为：
+\begin{equation}
+    \boxed{C_n=\frac{1}{2\pi}\int_{\BZ} d^2k\,\Omega_n^z(\bm{k})}
+\end{equation}
+占据带总 Chern 数：
+\begin{equation}
+    C=\sum_{n\in \mathrm{occ}} C_n,
+    \qquad
+    \sigma_{xy}=\frac{e^2}{h}C.
+\end{equation}
+\begin{itemize}
+    \item $C$ 是整数，因此对弱无序、弱相互作用和连续参数扰动稳定；
+    \item $C\neq0$ 需要破坏时间反演对称性，典型例子是整数 QHE 或 Haldane 模型；
+    \item $C$ 的变化必须伴随体能隙关闭，此时系统发生拓扑相变。
+\end{itemize}
+\begin{block}{物理含义}
+Chern数不是普通的局域序参量，而是\torange{占据态波函数在动量空间中的全局缠绕数}。它直接决定横向电导和边界手征通道数。
+\end{block}
+\end{frame}
+
+\begin{frame}{两能带模型中的拓扑图像：从 $\bm{k}$ 空间到 Bloch 球}
+常用二维两能带模型可写为：
+\begin{equation}
+    H(\bm{k})=d_0(\bm{k})\mathbb{I}+\bm{d}(\bm{k})\cdot\bm{\sigma}.
+\end{equation}
+能隙由 $|\bm{d}(\bm{k})|$ 控制。归一化向量 $\hat{\bm{d}}=\bm{d}/|\bm{d}|$ 定义从二维布里渊区到单位球面的映射：
+\begin{equation}
+    \hat{\bm{d}}:\quad T^2_{\BZ}\longrightarrow S^2.
+\end{equation}
+对应 Chern 数为：
+\begin{equation}
+    \boxed{C=\frac{1}{4\pi}\int_{\BZ} d^2k\,
+    \hat{\bm{d}}\cdot(\partial_{k_x}\hat{\bm{d}}\times\partial_{k_y}\hat{\bm{d}})}
+\end{equation}
+\begin{center}
+\topobox{拓扑 = 映射的缠绕次数；绝缘 = $|\bm{d}(\bm{k})|\neq0$ 使能隙不关闭。}
+\end{center}
+\end{frame}
+
+\subsection{时间反演对称性与 $Z_2$ 指标}
+
+\begin{frame}{时间反演对称性为何迫使总Chern数为零？}
+对自旋 $1/2$ 电子，时间反演算符满足：
+\begin{equation}
+    \Theta=i s_y K,\qquad \Theta^2=-1,
+\end{equation}
+其中 $K$ 为复共轭。时间反演对称性要求：
+\begin{equation}
+    \Theta H(\bm{k})\Theta^{-1}=H(-\bm{k}).
+\end{equation}
+Berry 曲率在时间反演下满足近似关系：
+\begin{equation}
+    \Omega(\bm{k})=-\Omega(-\bm{k}),
+\end{equation}
+故整个布里渊区积分给出 $C=0$。
+\vspace{0.4em}
+\begin{block}{问题}
+如果总 Chern 数必为零，时间反演对称绝缘体是否一定拓扑平庸？\textbf{答案是否定的。}Kane 和 Mele 指出，仍存在一个 $Z_2$ 指标区分普通绝缘体和量子自旋霍尔绝缘体\cite{KaneMele2005Z2}。
+\end{block}
+\end{frame}
+
+\begin{frame}{Kramers简并与螺旋边界态}
+在时间反演不变动量点（TRIM） $\bm{k}\equiv-\bm{k}+\bm{G}$，有 Kramers 定理：
+\begin{equation}
+    \Theta^2=-1\quad\Rightarrow\quad \ket{u}\ \text{与}\ \Theta\ket{u}\ \text{正交且简并}.
+\end{equation}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.52\textwidth}
+\begin{itemize}
+    \item 量子霍尔边界态：单向传播，称为\torange{手征态}；
+    \item 量子自旋霍尔边界态：反向传播的两个通道互为时间反演伙伴，称为\tblue{螺旋态}；
+    \item 非磁性杂质不能把一个 Kramers 态弹射到其时间反演伙伴，因此单粒子反向散射被抑制。
+\end{itemize}
+\end{column}
+\begin{column}{0.42\textwidth}
+\begin{tikzpicture}[scale=0.95, every node/.style={font=\small}]
+    \draw[thick] (0,0) -- (4,0);
+    \draw[very thick, myedge, ->] (0.3,0.25) -- (3.7,0.25);
+    \draw[very thick, mygap, <-] (0.3,-0.25) -- (3.7,-0.25);
+    \node[myedge] at (3.65,0.65) {$\uparrow, +k$};
+    \node[mygap] at (0.45,-0.65) {$\downarrow, -k$};
+    \node at (2,-1.1) {同一边缘上的螺旋通道};
+\end{tikzpicture}
+\end{column}
+\end{columns}
+\begin{center}
+\edgebox{边界态稳定性的根源：时间反演对称性 + 体能带拓扑非平庸。}
+\end{center}
+\end{frame}
+
+\begin{frame}{$Z_2$ 指标的物理判据}
+二维时间反演对称绝缘体的拓扑分类不是 $\mathbb{Z}$，而是：
+\begin{equation}
+    \nu=0,1\quad \in Z_2.
+\end{equation}
+\begin{itemize}
+    \item $\nu=0$：普通绝缘体，边界态若存在也可被无能隙地消除；
+    \item $\nu=1$：拓扑绝缘体，边界必须有奇数对 Kramers 边界态穿过体能隙；
+    \item 偶数对边界态可以两两湮灭，奇数对不能完全湮灭。
+\end{itemize}
+\vspace{0.4em}
+\begin{block}{直观理解}
+$Z_2$ 指标只关心“奇偶性”：费米能级穿过边界能带的 Kramers 对数是奇数还是偶数。奇数对应拓扑保护。
+\end{block}
+\begin{equation}
+    \boxed{(-1)^\nu=\prod_{i=1}^{4}\delta_i}\qquad
+    \text{二维反演对称体系中可用 TRIM 处宇称本征值计算。}
+\end{equation}
+\end{frame}
+
+% ============================================================
+\section{为什么“绝缘”？能带反转与边界导电}
+\subsection{能隙、带反转和拓扑相变}
+
+\begin{frame}{“绝缘”的含义：体能隙而非边界无导电}
+固体物理中，绝缘体通常指费米能级落在体能带禁带中：
+\begin{equation}
+    E_F\in(E_v,E_c),\qquad \Delta=E_c-E_v>0.
+\end{equation}
+拓扑绝缘体也满足这个条件，因此它首先是一个\gapbox{体绝缘体}。
+\vspace{0.6em}
+\begin{block}{与普通绝缘体的差别}
+普通绝缘体可以在不关闭能隙的情况下连续变形到原子极限；拓扑绝缘体不能。若要把拓扑绝缘体变成普通绝缘体，必须经历：
+\begin{equation}
+    \Delta>0\quad\rightarrow\quad \Delta=0\quad\rightarrow\quad \Delta>0.
+\end{equation}
+中间的 $\Delta=0$ 是拓扑相变点。
+\end{block}
+\end{frame}
+
+\begin{frame}{带反转：拓扑相的材料机制}
+许多拓扑绝缘体由强自旋轨道耦合导致\textbf{能带反转}：
+\begin{equation}
+    \text{普通顺序：}\quad s\text{-like conduction band above }p\text{-like valence band}
+\end{equation}
+\begin{equation}
+    \text{反转顺序：}\quad s\text{-like state falls below }p\text{-like state}.
+\end{equation}
+\begin{center}
+\resizebox{0.85\textwidth}{!}{%
+\begin{tikzpicture}[scale=0.85, every node/.style={font=\small}]
+    \draw[->] (0,0) -- (0,3.2) node[above] {$E$};
+    \draw[thick, myedge] (0.4,2.4) -- (2.2,2.4) node[right] {$s$};
+    \draw[thick, mygap] (0.4,1.0) -- (2.2,1.0) node[right] {$p$};
+    \node at (1.3,0.3) {普通能带顺序};
+    \draw[->, thick] (3.1,1.7) -- (4.0,1.7) node[midway, above] {SOC / 阱宽调控};
+    \draw[->] (5,0) -- (5,3.2) node[above] {$E$};
+    \draw[thick, myedge] (5.4,1.0) -- (7.2,1.0) node[right] {$s$};
+    \draw[thick, mygap] (5.4,2.4) -- (7.2,2.4) node[right] {$p$};
+    \node at (6.3,0.3) {反转能带顺序};
+    \draw[dashed] (5.4,1.7) -- (7.2,1.7);
+    \node[mytopo] at (6.3,3.45) {拓扑非平庸候选};
+\end{tikzpicture}%
+}
+\end{center}
+\begin{block}{物理图像}
+能带反转使价带和导带的轨道/宇称角色交换；在材料边界处，拓扑相与真空的“质量项符号”不同，必然形成界面束缚态。
+\end{block}
+\end{frame}
+
+\begin{frame}{Dirac质量项符号改变与边界态}
+低能拓扑相变常可由 Dirac 型哈密顿量描述：
+\begin{equation}
+    H(k)=v k_x\sigma_x+v k_y\sigma_y+m\sigma_z.
+\end{equation}
+能谱为：
+\begin{equation}
+    E_{\pm}(\bm{k})=\pm\sqrt{v^2k^2+m^2}.
+\end{equation}
+\begin{itemize}
+    \item $m\neq0$：体态有隙；
+    \item $m=0$：能隙关闭，拓扑相变点；
+    \item $m$ 的符号通常对应普通/反转能带结构。
+\end{itemize}
+若边界两侧 $m(x)$ 改变符号：
+\begin{equation}
+    m(x<0)<0,\qquad m(x>0)>0,
+\end{equation}
+则界面处出现局域的无能隙模式。这是 bulk-boundary correspondence 的最简物理图像之一。
+\end{frame}
+
+\subsection{体-边对应}
+
+\begin{frame}{体-边对应：拓扑数决定边界态}
+\begin{block}{Bulk-boundary correspondence}
+体能带拓扑不变量与边界无能隙模式之间存在对应关系：
+\begin{equation}
+    \text{bulk topological invariant}\quad\Longleftrightarrow\quad \text{number/parity of boundary modes}.
+\end{equation}
+\end{block}
+\begin{itemize}
+    \item Chern 绝缘体：$C$ 决定手征边界态条数；
+    \item 二维 TI：$Z_2$ 指标 $\nu=1$ 决定奇数对螺旋边缘态；
+    \item 三维 TI：强拓扑指标 $\nu_0=1$ 决定表面存在奇数个 Dirac 锥。
+\end{itemize}
+\vspace{0.5em}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+    \node[draw, rounded corners, fill=mygray!10, text width=3.2cm, align=center] (bulk) {体能带\\全局波函数拓扑};
+    \node[draw, rounded corners, fill=mygray!10, text width=3.2cm, align=center, right=2cm of bulk] (edge) {边界能谱\\无能隙交叉};
+    \draw[-{Latex[length=3mm]}, very thick, mytopo] (bulk) -- (edge) node[midway, above] {体-边对应};
+\end{tikzpicture}
+\end{center}
+\end{frame}
+
+% ============================================================
+\section{二维拓扑绝缘体：从 Kane--Mele 到 HgTe/CdTe}
+\subsection{Kane--Mele模型}
+
+\begin{frame}{Kane--Mele模型：石墨烯中的量子自旋霍尔相}
+Kane--Mele 模型是在蜂窝晶格上引入自旋轨道耦合的紧束缚模型\cite{KaneMele2005Z2}：
+\begin{equation}
+\begin{aligned}
+H=&\ t\sum_{\langle ij\rangle} c_i^\dagger c_j
++i\lambda_{SO}\sum_{\langle\!\langle ij\rangle\!\rangle}\nu_{ij}c_i^\dagger s_z c_j \\
+&+i\lambda_R\sum_{\langle ij\rangle}c_i^\dagger(\bm{s}\times\hat{\bm{d}}_{ij})_z c_j
++\lambda_v\sum_i\xi_i c_i^\dagger c_i .
+\end{aligned}
+\end{equation}
+\begin{itemize}
+    \item 最近邻跃迁 $t$ 给出 Dirac 锥；
+    \item 内禀 SOC $\lambda_{SO}$ 打开体能隙，并赋予自旋依赖的 Haldane 质量；
+    \item Rashba 项 $\lambda_R$ 破坏 $s_z$ 守恒，但只要时间反演对称性和体能隙仍在，$Z_2$ 拓扑相仍稳定。
+\end{itemize}
+\begin{block}{核心思想}
+量子自旋霍尔相可粗略看成两份时间反演互补的量子霍尔态：$C_\uparrow=-C_\downarrow$，总电荷 Hall 电导为零，但边界保留螺旋通道。
+\end{block}
+\end{frame}
+
+\begin{frame}{从 $C_\uparrow-C_\downarrow$ 到 $Z_2$}
+若 $s_z$ 守恒，可定义自旋 Chern 数：
+\begin{equation}
+    C_s=\frac{C_\uparrow-C_\downarrow}{2}.
+\end{equation}
+时间反演要求：
+\begin{equation}
+    C_\uparrow+C_\downarrow=0,
+\end{equation}
+但 $C_s$ 可以非零。
+\vspace{0.5em}
+\begin{block}{为什么需要 $Z_2$ 而不只是自旋 Chern 数？}
+实际材料中 Rashba SOC、反演不对称、相互作用或无序可能破坏 $s_z$ 守恒，自旋 Hall 电导不再严格量子化。但拓扑相并未消失；Kane--Mele 的 $Z_2$ 指标正是为了描述这种一般时间反演对称情形。
+\end{block}
+\begin{equation}
+    \nu=C_s\bmod 2.
+\end{equation}
+\end{frame}
+
+\subsection{BHZ模型与HgTe量子阱}
+
+\begin{frame}{BHZ模型：HgTe/CdTe量子阱的低能有效理论}
+Bernevig--Hughes--Zhang 提出 HgTe/CdTe 量子阱可实现 QSH 相\cite{Bernevig2006HgTe}。其低能有效哈密顿量具有块对角形式：
+\begin{equation}
+    H(\bm{k})=\begin{pmatrix}
+    h(\bm{k}) & 0\\
+    0 & h^*(-\bm{k})
+    \end{pmatrix},
+\end{equation}
+其中
+\begin{equation}
+    h(\bm{k})=\epsilon(\bm{k})\mathbb{I}_{2\times2}+A k_x\sigma_x-A k_y\sigma_y+M(\bm{k})\sigma_z,
+\end{equation}
+\begin{equation}
+    \epsilon(\bm{k})=C-D(k_x^2+k_y^2),\qquad
+    M(\bm{k})=M-B(k_x^2+k_y^2).
+\end{equation}
+\begin{block}{拓扑判据}
+$M/B<0$ 与 $M/B>0$ 对应不同拓扑相；改变 HgTe 量子阱厚度可以调控 $M$ 的符号，从而诱导普通绝缘体和 QSH 绝缘体之间的拓扑相变。
+\end{block}
+\end{frame}
+
+\begin{frame}{HgTe/CdTe中的带反转}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.55\textwidth}
+HgTe 的特殊性在于其体材料中存在反常能带顺序。量子阱厚度 $d$ 改变时，量子限域效应会调节 $E1$ 与 $H1$ 子带的相对顺序：
+\begin{itemize}
+    \item $d<d_c$：普通能带顺序，普通绝缘体；
+    \item $d>d_c$：反转能带顺序，QSH 拓扑绝缘体；
+    \item 理论和实验给出的临界厚度约为 $d_c\approx6.3\,\mathrm{nm}$。
+\end{itemize}
+\end{column}
+\begin{column}{0.4\textwidth}
+\begin{tikzpicture}[scale=0.9, every node/.style={font=\small}]
+\draw[->] (0,0) -- (0,3.3) node[above] {$E$};
+\draw[thick, myedge] (0.4,2.4) -- (2.2,2.4) node[right] {$E1$};
+\draw[thick, mygap] (0.4,1.0) -- (2.2,1.0) node[right] {$H1$};
+\node at (1.3,0.3) {$d<d_c$};
+\draw[->, thick] (2.8,1.7) -- (3.5,1.7);
+\draw[->] (4.1,0) -- (4.1,3.3) node[above] {$E$};
+\draw[thick, myedge] (4.5,1.0) -- (6.3,1.0) node[right] {$E1$};
+\draw[thick, mygap] (4.5,2.4) -- (6.3,2.4) node[right] {$H1$};
+\node at (5.4,0.3) {$d>d_c$};
+\end{tikzpicture}
+\end{column}
+\end{columns}
+\begin{block}{实验意义}
+HgTe/CdTe 量子阱给出了“厚度调控拓扑相变”的清晰平台，使拓扑绝缘体从理论概念进入可测量材料体系。
+\end{block}
+\end{frame}
+
+\begin{frame}{König 等实验：量子自旋霍尔绝缘体的输运证据}
+König 等在 HgTe/(Hg,Cd)Te 量子阱中实现并测量 QSH 绝缘体\cite{Konig2007HgTe}：
+\begin{itemize}
+    \item 制备不同厚度的 HgTe 量子阱，并用栅压调节费米能级；
+    \item 对 $d<6.3\,\mathrm{nm}$ 的普通量子阱，费米能级进入能隙时电导趋近于零；
+    \item 对 $d>6.3\,\mathrm{nm}$ 的反转量子阱，名义绝缘区出现接近 $2e^2/h$ 的残余电导平台；
+    \item 磁场会破坏时间反演对称性，使边缘态保护减弱，输运响应随之改变。
+\end{itemize}
+\vspace{0.3em}
+\begin{center}
+\edgebox{实验签名：体态绝缘区中的边缘输运电导平台。}
+\end{center}
+\end{frame}
+
+% ============================================================
+\section{三维拓扑绝缘体与表面 Dirac 费米子}
+\subsection{强/弱拓扑绝缘体}
+
+\begin{frame}{三维拓扑绝缘体：表面二维 Dirac 锥}
+三维 TI 的体态仍有能隙，但任意表面存在二维无能隙表面态。典型低能表面哈密顿量为：
+\begin{equation}
+    H_{\mathrm{surf}}=\hbar v_F(\bm{\sigma}\times\bm{k})\cdot\hat{\bm{n}},
+\end{equation}
+其中 $\hat{\bm{n}}$ 为表面法向。该哈密顿量给出：
+\begin{equation}
+    E_{\pm}(\bm{k})=\pm \hbar v_F|\bm{k}|.
+\end{equation}
+\begin{block}{自旋-动量锁定}
+表面电子的自旋方向与动量方向锁定，反向散射要求同时反转动量和自旋；在非磁性散射下，这一过程受到时间反演对称性抑制。
+\end{block}
+\begin{itemize}
+    \item 强 TI：存在奇数个表面 Dirac 锥；
+    \item 弱 TI：可理解为二维 TI 层状堆叠，对无序和表面取向更敏感。
+\end{itemize}
+\end{frame}
+
+\begin{frame}{三维 $Z_2$ 指标}
+三维时间反演对称绝缘体由四个 $Z_2$ 指标刻画：
+\begin{equation}
+    (\nu_0;\nu_1\nu_2\nu_3).
+\end{equation}
+\begin{itemize}
+    \item $\nu_0=1$：强拓扑绝缘体；
+    \item $\nu_0=0$ 但某些 $\nu_i=1$：弱拓扑绝缘体；
+    \item 若体系具有反演对称性，可通过 8 个 TRIM 点处占据带宇称本征值计算。
+\end{itemize}
+反演对称情形中，强指标满足：
+\begin{equation}
+    \boxed{(-1)^{\nu_0}=\prod_{i=1}^{8}\delta_i},
+    \qquad
+    \delta_i=\prod_{m\in\mathrm{occ}}\xi_{2m}(\Lambda_i),
+\end{equation}
+其中 $\xi_{2m}(\Lambda_i)=\pm1$ 为第 $i$ 个 TRIM 点上第 $m$ 对 Kramers 占据带的宇称本征值。
+\end{frame}
+
+\subsection{材料发展}
+
+\begin{frame}{材料脉络：从 Bi$_{1-x}$Sb$_x$ 到 Bi$_2$Se$_3$ 家族}
+\begin{itemize}
+    \item \textbf{第一代三维 TI：}Bi$_{1-x}$Sb$_x$，表面态复杂，但首次建立三维 TI 材料图像；
+    \item \textbf{第二代三维 TI：}Bi$_2$Se$_3$、Bi$_2$Te$_3$、Sb$_2$Te$_3$，具有较大体能隙和单个表面 Dirac 锥，更适合作为标准模型材料；
+    \item \textbf{实验表征：}ARPES 直接观测表面 Dirac 锥；STM/STS 观察局域态和散射图样；输运实验研究表面导电和量子振荡。
+\end{itemize}
+\begin{block}{Hasan--Kane 综述给出的总体图景}
+拓扑绝缘体是由自旋轨道耦合与时间反演对称性共同导致的一类能带拓扑相；二维 TI 是 QSH 绝缘体，三维 TI 表面支持自旋极化的二维 Dirac 费米子\cite{HasanKane2010}。
+\end{block}
+\end{frame}
+
+\begin{frame}{为什么实验上不总是“理想绝缘”？}
+实际材料中，体绝缘性经常被以下因素破坏：
+\begin{itemize}
+    \item 本征缺陷导致体载流子浓度过高；
+    \item 费米能级没有精确落在体能隙中；
+    \item 表面态和体态在输运中混合；
+    \item 磁性杂质或强无序可能破坏拓扑保护条件；
+    \item 接触、电荷陷阱和带弯曲使器件行为复杂化。
+\end{itemize}
+\begin{block}{研究难点}
+拓扑绝缘体最重要的不是“有没有表面态”这一概念问题，而是如何获得\torange{真正体绝缘、表面主导输运、界面可控}的材料和器件。
+\end{block}
+\end{frame}
+
+% ============================================================
+\section{目前发展、未来应用与课题价值}
+\subsection{发展方向}
+
+\begin{frame}{当前发展方向：从拓扑材料到拓扑量子器件}
+\begin{enumerate}
+    \item \textbf{材料搜索：}高通量计算、对称性指标、拓扑量子化学用于筛选拓扑材料；
+    \item \textbf{磁性拓扑体系：}量子反常霍尔效应、轴子绝缘体、拓扑磁电响应；
+    \item \textbf{超导邻近效应：}TI 表面与 $s$ 波超导体耦合，构造拓扑超导和 Majorana 零模候选平台；
+    \item \textbf{高阶拓扑绝缘体：}边界的边界导电，如三维体绝缘、二维面绝缘、一维铰链态导电；
+    \item \textbf{非平衡与光调控：}Floquet 拓扑相、泵浦响应、超快 ARPES；
+    \item \textbf{关联拓扑相：}强相互作用、莫尔材料、分数量子反常霍尔态等。
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{未来应用：哪些方向最有物理价值？}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.48\textwidth}
+\begin{exampleblock}{低功耗自旋电子学}
+\begin{itemize}
+    \item 螺旋边界态与自旋-动量锁定
+    \item 电流诱导自旋极化
+    \item 自旋轨道力矩器件
+\end{itemize}
+\end{exampleblock}
+\begin{exampleblock}{量子计量与电学标准}
+\begin{itemize}
+    \item 量子反常霍尔电阻标准
+    \item 无外磁场的边界输运
+\end{itemize}
+\end{exampleblock}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{exampleblock}{拓扑量子计算}
+\begin{itemize}
+    \item TI/超导异质结
+    \item Majorana 零能模
+    \item 非阿贝尔统计候选平台
+\end{itemize}
+\end{exampleblock}
+\begin{exampleblock}{光电与红外器件}
+\begin{itemize}
+    \item 表面态宽谱响应
+    \item 拓扑等离激元与近场光学
+    \item 自旋选择光电流
+\end{itemize}
+\end{exampleblock}
+\end{column}
+\end{columns}
+\end{frame}
+
+\subsection{研究价值与开放问题}
+
+\begin{frame}{课题研究价值：为什么值得在固体物理中重点讨论？}
+\begin{itemize}
+    \item \textbf{概念价值：}突破 Landau 对称性破缺范式，展示“无局域序参量”的能带拓扑分类；
+    \item \textbf{方法价值：}Berry 相、Chern 数、$Z_2$ 指标、Dirac 质量项等成为现代凝聚态理论基本工具；
+    \item \textbf{材料价值：}强 SOC 半导体、重元素层状材料、磁性拓扑材料成为材料物理核心方向；
+    \item \textbf{器件价值：}边界态、表面态、量子反常霍尔和 Majorana 平台连接低功耗电子学与量子信息；
+    \item \textbf{交叉价值：}拓扑概念已推广到光子晶体、声子晶体、冷原子、超导电路和非厄米系统。
+\end{itemize}
+\begin{center}
+\topobox{拓扑绝缘体的价值不只在一种材料，而在于提供了一套理解量子物态的新语言。}
+\end{center}
+\end{frame}
+
+\begin{frame}{仍然开放的问题}
+\begin{enumerate}
+    \item 如何制备真正体绝缘且表面输运占主导的三维 TI？
+    \item 如何在更高温度下稳定实现量子反常霍尔效应？
+    \item 如何区分 Majorana 零模与普通 Andreev 束缚态等平庸零偏压峰？
+    \item 强关联和拓扑能带耦合后会产生哪些新相？
+    \item 如何把拓扑保护从“存在性保护”推进到“器件性能保护”？
+\end{enumerate}
+\vspace{0.4em}
+\begin{block}{讨论班可展开的问题}
+拓扑保护是否意味着完全无耗散？为什么实际输运常偏离理想量子化？时间反演保护边界态与普通二维电子气的自旋轨道效应有何本质差别？
+\end{block}
+\end{frame}
+
+% ============================================================
+\section{展示总结与建议讲法}
+\subsection{核心结论}
+
+\begin{frame}{一页总结：拓扑绝缘体的逻辑闭环}
+\begin{enumerate}
+    \item \textbf{为什么绝缘？}体能带有隙，费米能级位于体禁带中；
+    \item \textbf{为什么导电？}边界/表面存在无能隙态；
+    \item \textbf{为什么拓扑？}占据态 Bloch 波函数在 $\BZ$ 上具有非平庸拓扑不变量；
+    \item \textbf{为什么稳定？}只要体能隙不关闭且保护对称性不破坏，边界态不能被连续消除；
+    \item \textbf{为什么重要？}它把能带论、几何相位、材料设计和量子器件连接成一个统一框架。
+\end{enumerate}
+\vspace{0.5em}
+\begin{center}
+\edgebox{普通绝缘体：体有隙，边界可无态。}\qquad
+\topobox{拓扑绝缘体：体有隙，边界必有态。}
+\end{center}
+\end{frame}
+
+\begin{frame}{建议的口头展示节奏}
+\begin{enumerate}
+    \item \textbf{先给矛盾：}“绝缘体为什么能导电？”用体绝缘/边界导电吸引听众；
+    \item \textbf{再给历史：}从 QHE 的 Chern 数引出“拓扑不变量”；
+    \item \textbf{再给推广：}时间反演体系中总 Chern 数为零，但 $Z_2$ 仍非平庸；
+    \item \textbf{再给模型：}Kane--Mele 与 BHZ 模型说明 SOC 和带反转；
+    \item \textbf{再给实验：}HgTe/CdTe 阱宽 $d_c\approx6.3$ nm 和 $2e^2/h$ 边缘电导平台；
+    \item \textbf{最后给前沿：}三维 TI、磁性 TI、拓扑超导、高阶拓扑和量子器件。
+\end{enumerate}
+\begin{block}{一句结束语}
+拓扑绝缘体说明：固体的“相”不仅可以由对称性刻画，也可以由量子态在动量空间中的全局几何结构刻画。
+\end{block}
+\end{frame}
+
+% ============================================================
+\begin{frame}[allowframebreaks]{参考文献}
+    \printbibliography
+\end{frame}
+
+\beamertemplateshadingbackground{structure.fg!20}{structure.fg!20}
+\begin{frame}[plain]
+	\vfill
+	\centering
+	{\Huge \color{structure.fg} 谢谢！}
+	\vfill
+\end{frame}
+
+\end{document}
