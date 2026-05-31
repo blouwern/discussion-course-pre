@@ -1,0 +1,4 @@
+slide/*
+!slide/*.tex
+!slide/*.bib
+!slide/*.sty

@@ -1,128 +1,6 @@
 % !TeX document-id = {f7875879-5045-4445-babb-05407a88cfd2}
 % !TEX program = xelatex
-% !BIB program = biber
 % !TEX encoding = UTF-8 Unicode
-
-\begin{filecontents*}{bib.bib}
-@article{KaneMele2005Z2,
-  author  = {Kane, C. L. and Mele, E. J.},
-  title   = {$Z_2$ Topological Order and the Quantum Spin Hall Effect},
-  journal = {Physical Review Letters},
-  volume  = {95},
-  number  = {14},
-  pages   = {146802},
-  year    = {2005},
-  doi     = {10.1103/PhysRevLett.95.146802}
-}
-@article{Bernevig2006HgTe,
-  author  = {Bernevig, B. Andrei and Hughes, Taylor L. and Zhang, Shou-Cheng},
-  title   = {Quantum Spin Hall Effect and Topological Phase Transition in {HgTe} Quantum Wells},
-  journal = {Science},
-  volume  = {314},
-  number  = {5806},
-  pages   = {1757--1761},
-  year    = {2006},
-  doi     = {10.1126/science.1133734}
-}
-@article{Konig2007HgTe,
-  author  = {K{\"o}nig, Markus and Wiedmann, Steffen and Br{\"u}ne, Christoph and Roth, Andreas and Buhmann, Hartmut and Molenkamp, Laurens W. and Qi, Xiao-Liang and Zhang, Shou-Cheng},
-  title   = {Quantum Spin Hall Insulator State in {HgTe} Quantum Wells},
-  journal = {Science},
-  volume  = {318},
-  number  = {5851},
-  pages   = {766--770},
-  year    = {2007},
-  doi     = {10.1126/science.1148047}
-}
-@article{HasanKane2010,
-  author  = {Hasan, M. Z. and Kane, C. L.},
-  title   = {Colloquium: Topological Insulators},
-  journal = {Reviews of Modern Physics},
-  volume  = {82},
-  number  = {4},
-  pages   = {3045--3067},
-  year    = {2010},
-  doi     = {10.1103/RevModPhys.82.3045}
-}
-@article{QiZhang2011,
-  author  = {Qi, Xiao-Liang and Zhang, Shou-Cheng},
-  title   = {Topological insulators and superconductors},
-  journal = {Reviews of Modern Physics},
-  volume  = {83},
-  number  = {4},
-  pages   = {1057--1110},
-  year    = {2011},
-  doi     = {10.1103/RevModPhys.83.1057}
-}
-@article{Haldane1988,
-  author  = {Haldane, F. D. M.},
-  title   = {Model for a Quantum Hall Effect without Landau Levels: Condensed-Matter Realization of the ``Parity Anomaly''},
-  journal = {Physical Review Letters},
-  volume  = {61},
-  number  = {18},
-  pages   = {2015--2018},
-  year    = {1988},
-  doi     = {10.1103/PhysRevLett.61.2015}
-}
-@article{Thouless1982TKNN,
-  author  = {Thouless, D. J. and Kohmoto, M. and Nightingale, M. P. and den Nijs, M.},
-  title   = {Quantized Hall Conductance in a Two-Dimensional Periodic Potential},
-  journal = {Physical Review Letters},
-  volume  = {49},
-  number  = {6},
-  pages   = {405--408},
-  year    = {1982},
-  doi     = {10.1103/PhysRevLett.49.405}
-}
-@article{FuKaneMele2007,
-  author  = {Fu, Liang and Kane, C. L. and Mele, E. J.},
-  title   = {Topological Insulators in Three Dimensions},
-  journal = {Physical Review Letters},
-  volume  = {98},
-  number  = {10},
-  pages   = {106803},
-  year    = {2007},
-  doi     = {10.1103/PhysRevLett.98.106803}
-}
-@article{FuKane2007Parity,
-  author  = {Fu, Liang and Kane, C. L.},
-  title   = {Topological insulators with inversion symmetry},
-  journal = {Physical Review B},
-  volume  = {76},
-  number  = {4},
-  pages   = {045302},
-  year    = {2007},
-  doi     = {10.1103/PhysRevB.76.045302}
-}
-@article{Xia2009Bi2Se3,
-  author  = {Xia, Y. and Qian, D. and Hsieh, D. and Wray, L. and Pal, A. and Lin, H. and Bansil, A. and Grauer, D. and Hor, Y. S. and Cava, R. J. and Hasan, M. Z.},
-  title   = {Observation of a large-gap topological-insulator class with a single Dirac cone on the surface},
-  journal = {Nature Physics},
-  volume  = {5},
-  pages   = {398--402},
-  year    = {2009},
-  doi     = {10.1038/nphys1274}
-}
-@article{Zhang2009Bi2Se3,
-  author  = {Zhang, H. and Liu, C.-X. and Qi, X.-L. and Dai, X. and Fang, Z. and Zhang, S.-C.},
-  title   = {Topological insulators in {Bi2Se3}, {Bi2Te3} and {Sb2Te3} with a single Dirac cone on the surface},
-  journal = {Nature Physics},
-  volume  = {5},
-  pages   = {438--442},
-  year    = {2009},
-  doi     = {10.1038/nphys1270}
-}
-@article{Bernevig2006QSH,
-  author  = {Bernevig, B. Andrei and Zhang, Shou-Cheng},
-  title   = {Quantum Spin Hall Effect},
-  journal = {Physical Review Letters},
-  volume  = {96},
-  number  = {10},
-  pages   = {106802},
-  year    = {2006},
-  doi     = {10.1103/PhysRevLett.96.106802}
-}
-\end{filecontents*}
 
 \documentclass[
 10pt,
@@ -140,11 +18,7 @@ aspectratio=169,
 %  noframetitlerule,
 ]{Verona}
 
-% -------------------- 参考文献 --------------------
-\usepackage[style=numeric, backend=biber, sorting=none]{biblatex}
-\addbibresource{bib.bib}
-\setbeamertemplate{bibliography item}[text]
-\renewcommand*{\citesetup}{\tiny}
+% -------------------- 参考文献（手动格式，无需 biblatex） --------------------
 
 % -------------------- 字体与中文 --------------------
 \usepackage[T1]{fontenc}
@@ -153,13 +27,17 @@ aspectratio=169,
 \usefonttheme{professionalfonts}
 \def\mathfamilydefault{\rmdefault}
 
-% 若编译环境没有 SimSun / Microsoft YaHei / SimHei，请改成你本机字体
-\setCJKmainfont{SimSun}[AutoFakeBold=true]
-\setCJKsansfont{Microsoft YaHei}[AutoFakeBold=true]
-\setCJKmonofont{SimHei}[AutoFakeBold=true]
+% Linux 环境可用字体（Noto CJK 系列）
+\setCJKmainfont{Noto Serif CJK SC}[AutoFakeBold=true]
+\setCJKsansfont{Noto Sans CJK SC}[AutoFakeBold=true]
+\setCJKmonofont{Noto Sans Mono CJK SC}[AutoFakeBold=true]
+\setCJKfamilyfont{zhli}{Noto Serif CJK SC}
 \providecommand{\lishu}{\CJKfamily{zhli}}
 
-% -------------------- 数学、图形、排版 --------------------
+% -------------------- 演讲者笔记（双屏模式） --------------------
+% 实际展示时取消下面一行注释，可在第二屏看到演讲提示：
+% \mode<beamer>{ \setbeameroption{show notes on second screen=right} }
+\usepackage{pgfpages}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta, positioning, calc, decorations.pathreplacing, fadings}
 \usepackage{braket}
@@ -171,7 +49,6 @@ aspectratio=169,
 \usepackage{multirow}
 \usepackage{booktabs}
 \usepackage{bm}
-\usepackage{physics}
 \usepackage{array}
 \usepackage{graphicx}
 
@@ -379,6 +256,49 @@ Chern数不是普通的局域序参量，而是\torange{占据态波函数在动
 \end{center}
 \end{frame}
 
+% -------------------- 补充：Haldane模型 --------------------
+\begin{frame}{Haldane模型：无净磁通的量子霍尔效应}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.52\textwidth}
+\textbf{动机：}在 QHE 之前，人们认为强磁场是获得非零 Chern 数的必要条件。Haldane (1988) 在蜂窝晶格上构造了一个\textbf{零净磁通}但具有非零 Chern 数的模型：
+\begin{itemize}
+    \item 最近邻跃迁 $t_1$（实跃迁）
+    \item 次近邻跃迁 $t_2 e^{\pm i\phi}$（带相位，交错符号）
+    \item 交错子晶格势 $\pm M$（破缺空间反演）
+\end{itemize}
+单位原胞内净磁通为零，但次近邻跃迁相位在 $K$ 和 $K'$ 点产生相反的局域磁通。
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+    \foreach \i in {0,1,2} {
+        \foreach \j in {0,1} {
+            \fill[mygray!60] ({1.2*\i+0.6*Mod(\j,2)}, {1.1*\j}) circle (0.08);
+            \fill[mygray!20] ({1.2*\i+0.6*Mod(\j+1,2)}, {1.1*\j}) circle (0.08);
+        }
+    }
+    \draw[thick, ->] (0.6,0) -- (1.2,0) node[midway, below, font=\tiny] {$t_1$};
+    \draw[thick, ->, myedge] (1.2,0) -- (1.8,1.1) node[midway, right, font=\tiny] {$t_2 e^{i\phi}$};
+    \node[font=\small] at (1.5,1.8) {A子晶格};
+    \node[font=\small] at (2.5,0.5) {B子晶格};
+\end{tikzpicture}
+\end{center}
+\vspace{0.4em}
+\begin{block}{结论}
+低能有效理论在 $K/K'$ 点各为两能带 Dirac 模型：
+\[
+H_\pm = v_F(k_x\sigma_x+k_y\sigma_y)+m_\pm\sigma_z
+\]
+$m_+$ 与 $m_-$ 同号 $\to C=0$；异号 $\to C=\pm1$。
+\end{block}
+\end{column}
+\end{columns}
+\vspace{0.3em}
+\begin{center}
+\topobox{Haldane 模型 = 两套 Chern 绝缘体在 $K$/$K'$ 点的时间反演破缺版本；Kane--Mele 模型 = 两套 Haldane 模型时间反演配对。}
+\end{center}
+\end{frame}
+
 \subsection{时间反演对称性与 $Z_2$ 指标}
 
 \begin{frame}{时间反演对称性为何迫使总Chern数为零？}
@@ -430,6 +350,53 @@ Berry 曲率在时间反演下满足近似关系：
 \end{center}
 \end{frame}
 
+% -------------------- 补充：自旋-动量锁定与背散射保护 --------------------
+\begin{frame}{为什么螺旋边缘态对非磁性杂质稳定？}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.55\textwidth}
+\textbf{自旋-动量锁定机制：}\\
+边缘态电子自旋方向与动量方向一一绑定。对单个 Dirac 锥表面态：
+\[
+H_{\mathrm{surf}} = \hbar v_F(\bm{\sigma}\times\bm{k})\cdot\hat{\bm{n}}
+\]
+自旋本征态满足 $\bm{\sigma}\perp\bm{k}$：动量 $\bm{k}$ 的电子自旋必垂直于 $\bm{k}$。
+
+\vspace{0.6em}
+\textbf{时间反演禁止 180$^\circ$ 背散射：}
+\begin{enumerate}
+    \item 弹性散射 $\bm{k}\to-\bm{k}$ 要求自旋 $\uparrow\to\downarrow$
+    \item 非磁性杂质的标量势 $\propto\mathbb{I}$ 无法翻转自旋
+    \item 磁性杂质可翻转自旋，但破坏时间反演对称性
+\end{enumerate}
+\end{column}
+\begin{column}{0.45\textwidth}
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+    \draw[->] (-2,0) -- (2,0) node[right] {$k_x$};
+    \draw[->] (0,-2) -- (0,2) node[above] {$k_y$};
+    % Fermi circle
+    \draw[myedge, thick] (0,0) circle (1.4);
+    % Spin arrows on Fermi surface
+    \foreach \ang in {30,60,120,150,210,240,300,330} {
+        \draw[mygap, thick, ->] ({1.4*cos(\ang)},{1.4*sin(\ang)}) -- ++({-0.6*sin(\ang)},{0.6*cos(\ang)});
+    }
+    \node at (0,1.6) {$\uparrow\downarrow$};
+    % Backscattering forbidden
+    \draw[red, thick, ->] (1.4,0) -- (-1.4,0);
+    \draw[red, thick] (-0.2,-0.2) -- (0.2,0.2);
+    \draw[red, thick] (-0.2,0.2) -- (0.2,-0.2);
+    \node[red, font=\footnotesize] at (0,-0.5) {禁止!};
+    \node[font=\small] at (2.3,-1.8) {自旋纹理};
+\end{tikzpicture}
+\end{center}
+\vspace{0.4em}
+\begin{block}{物理后果}
+非磁性无序不能局域化单个 Dirac 锥，表面保持金属性（弱反局域化）。
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
 \begin{frame}{$Z_2$ 指标的物理判据}
 二维时间反演对称绝缘体的拓扑分类不是 $\mathbb{Z}$，而是：
 \begin{equation}
@@ -479,19 +446,19 @@ $Z_2$ 指标只关心“奇偶性”：费米能级穿过边界能带的 Kramers
     \text{反转顺序：}\quad s\text{-like state falls below }p\text{-like state}.
 \end{equation}
 \begin{center}
-\resizebox{0.85\textwidth}{!}{%
-\begin{tikzpicture}[scale=0.85, every node/.style={font=\small}]
-    \draw[->] (0,0) -- (0,3.2) node[above] {$E$};
-    \draw[thick, myedge] (0.4,2.4) -- (2.2,2.4) node[right] {$s$};
-    \draw[thick, mygap] (0.4,1.0) -- (2.2,1.0) node[right] {$p$};
-    \node at (1.3,0.3) {普通能带顺序};
-    \draw[->, thick] (3.1,1.7) -- (4.0,1.7) node[midway, above] {SOC / 阱宽调控};
-    \draw[->] (5,0) -- (5,3.2) node[above] {$E$};
-    \draw[thick, myedge] (5.4,1.0) -- (7.2,1.0) node[right] {$s$};
-    \draw[thick, mygap] (5.4,2.4) -- (7.2,2.4) node[right] {$p$};
-    \node at (6.3,0.3) {反转能带顺序};
+\resizebox{0.75\textwidth}{!}{%
+\begin{tikzpicture}[scale=0.85, every node/.style={font=\scriptsize}]
+    \draw[->] (0,0) -- (0,3.2) node[above] {\footnotesize $E$};
+    \draw[thick, myedge] (0.4,2.4) -- (2.2,2.4) node[right] {\footnotesize $s$};
+    \draw[thick, mygap] (0.4,1.0) -- (2.2,1.0) node[right] {\footnotesize $p$};
+    \node at (1.3,0.3) {\footnotesize 普通能带顺序};
+    \draw[->, thick] (3.1,1.7) -- (4.0,1.7) node[midway, above] {\footnotesize SOC / 阱宽调控};
+    \draw[->] (5,0) -- (5,3.2) node[above] {\footnotesize $E$};
+    \draw[thick, myedge] (5.4,1.0) -- (7.2,1.0) node[right] {\footnotesize $s$};
+    \draw[thick, mygap] (5.4,2.4) -- (7.2,2.4) node[right] {\footnotesize $p$};
+    \node at (6.3,0.3) {\footnotesize 反转能带顺序};
     \draw[dashed] (5.4,1.7) -- (7.2,1.7);
-    \node[mytopo] at (6.3,3.45) {拓扑非平庸候选};
+    \node[mytopo] at (6.3,3.45) {\footnotesize 拓扑非平庸候选};
 \end{tikzpicture}%
 }
 \end{center}
@@ -650,7 +617,7 @@ König 等在 HgTe/(Hg,Cd)Te 量子阱中实现并测量 QSH 绝缘体\cite{Koni
 \end{itemize}
 \vspace{0.3em}
 \begin{center}
-\edgebox{实验签名：体态绝缘区中的边缘输运电导平台。}
+\edgebox{实验判据：体态进入绝缘区时，若仍测到 $\sim 2e^2/h$ 的残余电导平台，则是边缘输运的直接证据。}
 \end{center}
 \end{frame}
 
@@ -723,6 +690,48 @@ König 等在 HgTe/(Hg,Cd)Te 量子阱中实现并测量 QSH 绝缘体\cite{Koni
 \end{frame}
 
 % ============================================================
+% -------------------- 补充：实验表征技术 --------------------
+\begin{frame}{实验表征：如何区分体态与表面态？}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.48\textwidth}
+\begin{block}{ARPES（角分辨光电子能谱）}
+\begin{itemize}
+    \item 直接测量 $\bm{k}$ 空间能带色散
+    \item 观测表面 Dirac 锥：线性色散 + 自旋极化
+    \item \textbf{优势：}动量分辨，直接可视拓扑表面态
+    \item \textbf{局限：}仅表面敏感（$\sim$nm），需超高真空
+\end{itemize}
+\end{block}
+\vspace{0.4em}
+\begin{block}{STM/STS（扫描隧道显微/谱）}
+\begin{itemize}
+    \item 实空间原子分辨 + 局域态密度 $dI/dV$
+    \item 准粒子干涉（QPI）图案反映散射选择定则
+    \item \textbf{优势：}局域探测，可看杂质散射
+    \item \textbf{局限：}仅表面，视场小
+\end{itemize}
+\end{block}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{block}{输运测量}
+\begin{itemize}
+    \item 栅压调控 $E_F$，扫描体隙/表面导电区
+    \item 弱反局域化（WAL）：$\pi$ Berry 相位的磁电导特征
+    \item Shubnikov--de Haas 振荡提取表面载流子参数
+    \item 非局域输运测量边缘/表面通道长度
+    \item \textbf{优势：}器件相关，可做栅压/温度/磁场依赖
+    \item \textbf{局限：}体态混合、接触电阻、带弯曲
+\end{itemize}
+\end{block}
+\vspace{0.4em}
+\begin{center}
+\edgebox{理想验证链：ARPES 看 Dirac 锥 + STM 看散射保护 + 输运看电导平台。}
+\end{center}
+\end{column}
+\end{columns}
+\end{frame}
+
+% ============================================================
 \section{目前发展、未来应用与课题价值}
 \subsection{发展方向}
 
@@ -773,6 +782,54 @@ König 等在 HgTe/(Hg,Cd)Te 量子阱中实现并测量 QSH 绝缘体\cite{Koni
 \end{columns}
 \end{frame}
 
+% -------------------- 补充：Majorana零模 --------------------
+\begin{frame}{从拓扑绝缘体到 Majorana 零模}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.52\textwidth}
+\textbf{物理链条：TI 表面 + $s$ 波超导体}
+
+\vspace{0.4em}
+在三维 TI 表面沉积 $s$ 波超导体（如 Nb, Al），超导近邻效应在表面 Dirac 费米子中诱导配对：
+\[
+H_{\mathrm{BdG}} =
+\begin{pmatrix}
+H_{\mathrm{surf}}(\bm{k})-\mu & \Delta \\
+\Delta^\dagger & -H_{\mathrm{surf}}^*(-\bm{k})+\mu
+\end{pmatrix}
+\]
+其中 $\Delta=\Delta_0 i\sigma_y$（自旋单态配对）。
+
+\vspace{0.4em}
+\textbf{关键结果：}
+\begin{itemize}
+    \item 有效配对具有 $p+ip$ 对称性
+    \item 涡旋核心或边界束缚 \textbf{Majorana 零能模}（$\gamma^\dagger=\gamma$）
+    \item 两个 Majorana 零模可编码一个拓扑量子比特
+\end{itemize}
+\end{column}
+\begin{column}{0.48\textwidth}
+\begin{center}
+\begin{tikzpicture}[scale=0.9, every node/.style={font=\small}]
+    \fill[mygray!15] (0,0) rectangle (4.5,1.8);
+    \node at (2.25,0.9) {3D TI (体绝缘)};
+    \fill[myedge!20] (0,0) -- (4.5,0) -- (4.5,-0.4) -- (0,-0.4) -- cycle;
+    \node[myedge, font=\small] at (2.25,-0.2) {表面 Dirac 费米子};
+    \fill[mygap!30] (0,1.8) rectangle (4.5,2.5);
+    \node[mygap, font=\small] at (2.25,2.15) {$s$ 波超导体};
+    % Vortex
+    \draw[red, thick] (2.25,1.3) circle (0.15);
+    \node[red, font=\footnotesize] at (3.0,1.3) {涡旋 (vortex)};
+    \node[red, font=\footnotesize\bfseries] at (2.25,0.95) {$\gamma$ (MZM)};
+\end{tikzpicture}
+\end{center}
+\vspace{0.4em}
+\begin{block}{为什么对量子计算重要？}
+Majorana 零模满足\textbf{非阿贝尔编织统计}：交换两个 MZM 不改变能量，但改变量子态——可用于实现容错拓扑量子门。
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
 \subsection{研究价值与开放问题}
 
 \begin{frame}{课题研究价值：为什么值得在固体物理中重点讨论？}
@@ -819,25 +876,42 @@ König 等在 HgTe/(Hg,Cd)Te 量子阱中实现并测量 QSH 绝缘体\cite{Koni
 \edgebox{普通绝缘体：体有隙，边界可无态。}\qquad
 \topobox{拓扑绝缘体：体有隙，边界必有态。}
 \end{center}
-\end{frame}
 
-\begin{frame}{建议的口头展示节奏}
-\begin{enumerate}
-    \item \textbf{先给矛盾：}“绝缘体为什么能导电？”用体绝缘/边界导电吸引听众；
-    \item \textbf{再给历史：}从 QHE 的 Chern 数引出“拓扑不变量”；
-    \item \textbf{再给推广：}时间反演体系中总 Chern 数为零，但 $Z_2$ 仍非平庸；
-    \item \textbf{再给模型：}Kane--Mele 与 BHZ 模型说明 SOC 和带反转；
-    \item \textbf{再给实验：}HgTe/CdTe 阱宽 $d_c\approx6.3$ nm 和 $2e^2/h$ 边缘电导平台；
-    \item \textbf{最后给前沿：}三维 TI、磁性 TI、拓扑超导、高阶拓扑和量子器件。
-\end{enumerate}
-\begin{block}{一句结束语}
-拓扑绝缘体说明：固体的“相”不仅可以由对称性刻画，也可以由量子态在动量空间中的全局几何结构刻画。
-\end{block}
+\note[itemize]{
+    \item \textbf{先给矛盾：}``绝缘体为什么能导电？''用体绝缘/边界导电吸引听众
+    \item \textbf{再给历史：}从 QHE 的 Chern 数引出``拓扑不变量''
+    \item \textbf{再给推广：}时间反演体系中总 Chern 数为零，但 $Z_2$ 仍非平庸
+    \item \textbf{再给模型：}Kane--Mele 与 BHZ 模型说明 SOC 和带反转
+    \item \textbf{再给实验：}HgTe/CdTe 阱宽 $d_c\approx6.3$\,nm 和 $2e^2/h$ 边缘电导平台
+    \item \textbf{最后给前沿：}三维 TI、磁性 TI、拓扑超导、高阶拓扑和量子器件
+    \item[] \textit{结束语：固体的``相''不仅可以由对称性刻画，也可以由量子态在动量空间中的全局几何结构刻画。}
+}
 \end{frame}
 
 % ============================================================
 \begin{frame}[allowframebreaks]{参考文献}
-    \printbibliography
+    \setbeamertemplate{bibliography item}[text]
+    \begin{thebibliography}{10}
+    \bibitem{KaneMele2005Z2}
+    C.~L.~Kane and E.~J.~Mele,
+    ``$Z_2$ Topological Order and the Quantum Spin Hall Effect,''
+    \textit{Physical Review Letters} \textbf{95}, 146802 (2005).
+
+    \bibitem{Bernevig2006HgTe}
+    B.~A.~Bernevig, T.~L.~Hughes, and S.-C.~Zhang,
+    ``Quantum Spin Hall Effect and Topological Phase Transition in HgTe Quantum Wells,''
+    \textit{Science} \textbf{314}, 1757--1761 (2006).
+
+    \bibitem{Konig2007HgTe}
+    M.~K\"onig \textit{et al.},
+    ``Quantum Spin Hall Insulator State in HgTe Quantum Wells,''
+    \textit{Science} \textbf{318}, 766--770 (2007).
+
+    \bibitem{HasanKane2010}
+    M.~Z.~Hasan and C.~L.~Kane,
+    ``Colloquium: Topological Insulators,''
+    \textit{Reviews of Modern Physics} \textbf{82}, 3045--3067 (2010).
+    \end{thebibliography}
 \end{frame}
 
 \beamertemplateshadingbackground{structure.fg!20}{structure.fg!20}
