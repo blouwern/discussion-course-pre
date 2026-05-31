@@ -137,10 +137,10 @@ aspectratio=169,
 \end{columns}
 \end{frame}
 
-\begin{frame}{拓扑绝缘体的关键词}
+\begin{frame}{拓扑绝缘体的核心要点}
 \begin{columns}[onlytextwidth]
 \begin{column}{0.48\textwidth}
-\begin{exampleblock}{物理关键词}
+\begin{exampleblock}{物理上：}
 \begin{itemize}
     \item 能带反转（band inversion）
     \item 自旋轨道耦合（spin-orbit coupling）
@@ -151,7 +151,7 @@ aspectratio=169,
 \end{exampleblock}
 \end{column}
 \begin{column}{0.48\textwidth}
-\begin{exampleblock}{数学关键词}
+\begin{exampleblock}{数学上：}
 \begin{itemize}
     \item Berry connection / Berry curvature
     \item Chern number
@@ -168,7 +168,7 @@ aspectratio=169,
 \end{block}
 \end{frame}
 
-\begin{frame}{报告脉络：从量子霍尔到拓扑绝缘体}
+\begin{frame}{从量子霍尔到拓扑绝缘体}
 \vspace{-0.4em}
 \begin{center}
 \resizebox{0.94\textwidth}{!}{%
@@ -259,7 +259,7 @@ Chern数不是普通的局域序参量，而是\torange{占据态波函数在动
 % -------------------- 补充：Haldane模型 --------------------
 \begin{frame}{Haldane模型：无净磁通的量子霍尔效应}
 \begin{columns}[onlytextwidth]
-\begin{column}{0.52\textwidth}
+\begin{column}{0.5\textwidth}
 \textbf{动机：}在 QHE 之前，人们认为强磁场是获得非零 Chern 数的必要条件。Haldane (1988) 在蜂窝晶格上构造了一个\textbf{零净磁通}但具有非零 Chern 数的模型：
 \begin{itemize}
     \item 最近邻跃迁 $t_1$（实跃迁）
@@ -353,7 +353,7 @@ Berry 曲率在时间反演下满足近似关系：
 % -------------------- 补充：自旋-动量锁定与背散射保护 --------------------
 \begin{frame}{为什么螺旋边缘态对非磁性杂质稳定？}
 \begin{columns}[onlytextwidth]
-\begin{column}{0.55\textwidth}
+\begin{column}{0.5\textwidth}
 \textbf{自旋-动量锁定机制：}\\
 边缘态电子自旋方向与动量方向一一绑定。对单个 Dirac 锥表面态：
 \[
@@ -389,12 +389,12 @@ H_{\mathrm{surf}} = \hbar v_F(\bm{\sigma}\times\bm{k})\cdot\hat{\bm{n}}
     \node[font=\small] at (2.3,-1.8) {自旋纹理};
 \end{tikzpicture}
 \end{center}
-\vspace{0.4em}
 \begin{block}{物理后果}
 非磁性无序不能局域化单个 Dirac 锥，表面保持金属性（弱反局域化）。
 \end{block}
 \end{column}
 \end{columns}
+
 \end{frame}
 
 \begin{frame}{$Z_2$ 指标的物理判据}
@@ -691,36 +691,69 @@ König 等在 HgTe/(Hg,Cd)Te 量子阱中实现并测量 QSH 绝缘体\cite{Koni
 
 % ============================================================
 % -------------------- 补充：实验表征技术 --------------------
-\begin{frame}{实验表征：如何区分体态与表面态？}
+\begin{frame}{实验表征（一）：光谱与扫描探针技术}
 \begin{columns}[onlytextwidth]
-\begin{column}{0.48\textwidth}
+\begin{column}{0.50\textwidth}
 \begin{block}{ARPES（角分辨光电子能谱）}
 \begin{itemize}
     \item 直接测量 $\bm{k}$ 空间能带色散
     \item 观测表面 Dirac 锥：线性色散 + 自旋极化
     \item \textbf{优势：}动量分辨，直接可视拓扑表面态
-    \item \textbf{局限：}仅表面敏感（$\sim$nm），需超高真空
+    \item \textbf{局限：}仅表面敏感（$\sim$nm），需超高真空，对体绝缘性要求高
 \end{itemize}
 \end{block}
 \vspace{0.4em}
+\begin{center}
+\begin{tikzpicture}[scale=0.7, every node/.style={font=\footnotesize}]
+    \draw[->] (0,0) -- (3.5,0) node[right] {$k$};
+    \draw[->] (0,0) -- (0,3) node[above] {$E$};
+    \draw[red, dashed] (0,1.8) -- (3.5,1.8) node[right, font=\tiny] {$E_F$};
+    \draw[myedge, very thick] (0.5,0.5) -- (1.8,1.8);
+    \draw[myedge, very thick] (0.5,3.0) -- (1.8,1.8);
+    \node[myedge, font=\tiny] at (2.5,1.2) {Dirac 锥};
+\end{tikzpicture}
+\end{center}
+\end{column}
+\begin{column}{0.50\textwidth}
 \begin{block}{STM/STS（扫描隧道显微/谱）}
 \begin{itemize}
     \item 实空间原子分辨 + 局域态密度 $dI/dV$
-    \item 准粒子干涉（QPI）图案反映散射选择定则
-    \item \textbf{优势：}局域探测，可看杂质散射
-    \item \textbf{局限：}仅表面，视场小
+    \item 准粒子干涉（QPI）：散射波矢反映自旋纹理
+    \item \textbf{优势：}局域探测，可看杂质散射和驻波
+    \item \textbf{局限：}仅表面，视场小，数据分析依赖建模
+\end{itemize}
+\end{block}
+\vspace{0.4em}
+\begin{block}{共同局限}
+两种技术均仅探测表面（深度 $\sim$nm），无法直接获取体态信息。需结合输运测量确认体绝缘性。
+\end{block}
+\end{column}
+\end{columns}
+\end{frame}
+
+\begin{frame}{实验表征（二）：输运测量与验证链}
+\begin{columns}[onlytextwidth]
+\begin{column}{0.55\textwidth}
+\begin{block}{输运测量的核心手段}
+\begin{itemize}
+    \item \textbf{栅压扫描：}调控 $E_F$ 穿过体能隙，在绝缘区中寻找残余电导平台
+    \item \textbf{弱反局域化（WAL）：}$\pi$ Berry 相位产生负磁电导，是 Dirac 费米子的输运指纹
+    \item \textbf{Shubnikov--de Haas 振荡：}提取表面载流子浓度、迁移率和有效质量
+    \item \textbf{非局域测量：}利用边缘/表面通道的长程输运分离体态和边界态
+\end{itemize}
+\vspace{0.4em}
+\begin{itemize}
+    \item \textbf{优势：}器件相关，可做栅压/温度/磁场扫描
+    \item \textbf{局限：}体载流子混合、接触电阻、能带弯曲
 \end{itemize}
 \end{block}
 \end{column}
-\begin{column}{0.48\textwidth}
-\begin{block}{输运测量}
+\begin{column}{0.45\textwidth}
+\begin{block}{互补策略}
+不同技术提供正交信息：
 \begin{itemize}
-    \item 栅压调控 $E_F$，扫描体隙/表面导电区
-    \item 弱反局域化（WAL）：$\pi$ Berry 相位的磁电导特征
-    \item Shubnikov--de Haas 振荡提取表面载流子参数
-    \item 非局域输运测量边缘/表面通道长度
-    \item \textbf{优势：}器件相关，可做栅压/温度/磁场依赖
-    \item \textbf{局限：}体态混合、接触电阻、带弯曲
+    \item 光谱技术 $\to$ \textbf{存在性}（Dirac 锥是否存在）
+    \item 输运测量 $\to$ \textbf{功能性}（导电是否在边界/表面）
 \end{itemize}
 \end{block}
 \vspace{0.4em}
@@ -785,7 +818,7 @@ König 等在 HgTe/(Hg,Cd)Te 量子阱中实现并测量 QSH 绝缘体\cite{Koni
 % -------------------- 补充：Majorana零模 --------------------
 \begin{frame}{从拓扑绝缘体到 Majorana 零模}
 \begin{columns}[onlytextwidth]
-\begin{column}{0.52\textwidth}
+\begin{column}{0.5\textwidth}
 \textbf{物理链条：TI 表面 + $s$ 波超导体}
 
 \vspace{0.4em}
@@ -811,7 +844,7 @@ H_{\mathrm{surf}}(\bm{k})-\mu & \Delta \\
 \begin{center}
 \begin{tikzpicture}[scale=0.9, every node/.style={font=\small}]
     \fill[mygray!15] (0,0) rectangle (4.5,1.8);
-    \node at (2.25,0.9) {3D TI (体绝缘)};
+    \node at (2.25,1.2) {3D TI (体绝缘)};
     \fill[myedge!20] (0,0) -- (4.5,0) -- (4.5,-0.4) -- (0,-0.4) -- cycle;
     \node[myedge, font=\small] at (2.25,-0.2) {表面 Dirac 费米子};
     \fill[mygap!30] (0,1.8) rectangle (4.5,2.5);
@@ -819,7 +852,7 @@ H_{\mathrm{surf}}(\bm{k})-\mu & \Delta \\
     % Vortex
     \draw[red, thick] (2.25,1.3) circle (0.15);
     \node[red, font=\footnotesize] at (3.0,1.3) {涡旋 (vortex)};
-    \node[red, font=\footnotesize\bfseries] at (2.25,0.95) {$\gamma$ (MZM)};
+    \node[red, font=\footnotesize\bfseries] at (2.25,0.5) {$\gamma$ (MZM)};
 \end{tikzpicture}
 \end{center}
 \vspace{0.4em}
